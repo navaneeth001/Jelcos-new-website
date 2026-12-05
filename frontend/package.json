@@ -91,7 +91,10 @@
       "/services/medical-tourism",
       "/book",
       "/instructions",
-      "/app"
+      "/app",
+      "/karunagappally",
+      "/ayathil",
+      "/kalluvathukkal"
     ]
   },
   "devDependencies": {

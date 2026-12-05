@@ -26,8 +26,6 @@ const AboutPage = () => {
     },
   ];
 
-  const areas = ['Kollam', 'Trivandrum', 'Parippally', 'Chathanoor', 'Paravoor', 'Varkala', 'Kallambalam', 'Attingal', 'Kazhakoottam'];
-
   return (
     <main className="pt-20 bg-white">
       {/* Hero */}
@@ -166,9 +164,10 @@ const AboutPage = () => {
                   home healthcare providers.
                 </p>
                 <p>
-                  Our Kalluvathukkal branch extends that same standard to Parippally, Chathanoor,
-                  Paravoor, Varkala, Kallambalam, Attingal and Kazhakoottam — so quality care
-                  isn&apos;t limited to the city.
+                  From our Ayathil head office to our Kalluvathukkal and Karunagappally branches,
+                  we extend the same standard of care to Parippally, Chathanoor, Paravoor, Varkala,
+                  Kallambalam, Attingal, Kazhakoottam, Kayamkulam, Haripad, Oachira, Chavara,
+                  Sasthamkotta and all areas within 50 km — so quality care isn&apos;t limited to the city.
                 </p>
                 <p>
                   NRI families are a big part of our story: daily updates, photo reports and a
@@ -204,9 +203,9 @@ const AboutPage = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Reveal className="max-w-2xl mb-8">
             <p className="text-xs font-bold tracking-[0.18em] uppercase text-teal-600">Where to find us</p>
-            <h2 className="font-display text-2xl md:text-3xl font-extrabold text-ink mt-2">Two branches, all of Kerala</h2>
+            <h2 className="font-display text-2xl md:text-3xl font-extrabold text-ink mt-2">Three branches, all of Kerala</h2>
           </Reveal>
-          <div className="grid md:grid-cols-2 gap-4">
+          <div className="grid md:grid-cols-3 gap-4">
             <Reveal>
               <div className="bg-white border border-slate-200 rounded-2xl p-7">
                 <div className="flex items-start justify-between gap-3">
@@ -215,8 +214,13 @@ const AboutPage = () => {
                     <Star size={12} className="fill-amber-400 text-amber-400" /> {contactInfo.ratingMain}
                   </span>
                 </div>
+                <p className="text-xs font-bold text-teal-600 mt-1">Head Office · Kollam</p>
                 <p className="text-ink-soft text-[15px] mt-2 flex items-start gap-2">
                   <MapPin size={16} className="mt-1 shrink-0 text-teal-600" /> {contactInfo.address}
+                </p>
+                <p className="text-ink-faint text-sm mt-2">
+                  Serving Kollam city and surrounding areas, all Kerala and outside Kerala
+                  consultation — responsible for service quality and training
                 </p>
                 <div className="flex flex-wrap gap-3 mt-4">
                   <a href="tel:+919446978999" className="inline-flex items-center gap-2 text-teal-700 font-bold">
@@ -248,15 +252,29 @@ const AboutPage = () => {
                 </div>
               </div>
             </Reveal>
+            <Reveal delay={160}>
+              <div className="bg-white border border-slate-200 rounded-2xl p-7">
+                <div className="flex items-start justify-between gap-3">
+                  <h3 className="font-display font-bold text-ink text-lg">Branch — Karunagappally</h3>
+                  <span className="inline-flex items-center gap-1 bg-amber-50 border border-amber-200 rounded-full px-2.5 py-1 text-xs font-extrabold text-amber-700 shrink-0">
+                    <Star size={12} className="fill-amber-400 text-amber-400" /> {contactInfo.ratingBranch3}
+                  </span>
+                </div>
+                <p className="text-ink-soft text-[15px] mt-2">{contactInfo.addressBranch3}</p>
+                <p className="text-ink-faint text-sm mt-1">{contactInfo.branch3Areas}</p>
+                <div className="flex flex-wrap gap-3 mt-4">
+                  <a href={`tel:${contactInfo.branch3Phone}`} className="inline-flex items-center gap-2 text-teal-700 font-bold">
+                    <Phone size={16} /> {contactInfo.branch3Phone}
+                  </a>
+                  <a href={contactInfo.branch3Link} target="_blank" rel="noopener noreferrer" className="text-sm font-bold text-teal-600 underline">
+                    View on map
+                  </a>
+                </div>
+              </div>
+            </Reveal>
+
           </div>
           <Reveal className="mt-6">
-            <div className="flex flex-wrap gap-2">
-              {areas.map((a) => (
-                <span key={a} className="bg-white border border-slate-200 rounded-full px-4 py-1.5 text-sm font-semibold text-ink-soft">
-                  {a}
-                </span>
-              ))}
-            </div>
             <div className="flex flex-wrap gap-4 mt-5 text-sm text-ink-soft">
               <span className="inline-flex items-center gap-1.5"><Mail size={15} className="text-teal-600" /> {contactInfo.email}</span>
               <span className="inline-flex items-center gap-1.5"><Clock size={15} className="text-teal-600" /> {contactInfo.hours}</span>

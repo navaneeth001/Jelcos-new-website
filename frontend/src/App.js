@@ -8,6 +8,9 @@ import { Toaster } from "./components/ui/sonner";
 
 import Home from "./pages/Home";
 import AboutPage from "./pages/AboutPage";
+import KarunagappallyBranchPage from "./pages/KarunagappallyBranchPage";
+import AyathilBranchPage from "./pages/AyathilBranchPage";
+import KalluvathukkalBranchPage from "./pages/KalluvathukkalBranchPage";
 import ServicesPage from "./pages/ServicesPage";
 import ServiceDetailPage from "./pages/ServiceDetailPage";
 import BookingPage from "./pages/BookingPage";
@@ -22,6 +25,9 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<AboutPage />} />
+          <Route path="/karunagappally" element={<KarunagappallyBranchPage />} />
+          <Route path="/ayathil" element={<AyathilBranchPage />} />
+          <Route path="/kalluvathukkal" element={<KalluvathukkalBranchPage />} />
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/services/:slug" element={<ServiceDetailPage />} />
           <Route path="/book" element={<BookingPage />} />

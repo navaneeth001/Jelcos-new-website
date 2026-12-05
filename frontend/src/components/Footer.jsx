@@ -27,6 +27,9 @@ const Footer = () => {
               <a href={`tel:${contactInfo.branchPhone}`} className="flex items-center gap-2 hover:text-white transition-colors">
                 <Phone size={16} /> {contactInfo.branchPhone}
               </a>
+              <a href={`tel:${contactInfo.branch3Phone}`} className="flex items-center gap-2 hover:text-white transition-colors">
+                <Phone size={16} /> {contactInfo.branch3Phone}
+              </a>
               <a href={`mailto:${contactInfo.email}`} className="flex items-center gap-2 hover:text-white transition-colors">
                 <Mail size={16} /> {contactInfo.email}
               </a>
@@ -57,6 +60,16 @@ const Footer = () => {
                   <p className="text-slate-400 mt-1 text-xs">★ {contactInfo.ratingBranch} on Google · {contactInfo.branch2Areas}</p>
                 </div>
               </div>
+              <div className="flex items-start gap-2">
+                <MapPin size={16} className="mt-1 shrink-0" />
+                <div>
+                  <a href={contactInfo.branch3Link} target="_blank" rel="noopener noreferrer" className="text-sm hover:text-white transition-colors">
+                    {contactInfo.addressBranch3}
+                  </a>
+                  <p className="text-slate-400 mt-1 text-xs">★ {contactInfo.ratingBranch3} on Google · {contactInfo.branch3Areas}</p>
+                </div>
+              </div>
+
             </div>
           </div>
 

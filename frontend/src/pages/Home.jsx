@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { FileText, ArrowRight } from 'lucide-react';
+import { FileText, ArrowRight, MapPin } from 'lucide-react';
 import Hero from '../components/Hero';
 import VideoShowcase from '../components/VideoShowcase';
 import Journey from '../components/Journey';
@@ -53,8 +53,8 @@ const Home = () => {
               Kollam&apos;s home healthcare team, trusted by 5,000+ families
             </h2>
             <p className="text-ink-soft mt-3">
-              From our Ayathil head office to our Kalluvathukkal branch — verified nurses,
-              honest pricing, and a coordinator who answers.
+              From our Ayathil head office to our Kalluvathukkal and Karunagappally branches — verified
+              nurses, honest pricing, and a coordinator who answers.
             </p>
             <button
               onClick={() => navigate('/about')}
@@ -72,25 +72,88 @@ const Home = () => {
 
       <section className="py-16 bg-sand border-t border-slate-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Reveal className="max-w-2xl mx-auto">
-            <div
-              onClick={() => navigate('/instructions')}
-              className="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition-all hover:-translate-y-0.5 cursor-pointer group flex items-center gap-5"
-            >
-              <div className="w-14 h-14 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center shrink-0">
-                <FileText size={26} />
-              </div>
-              <div className="flex-1">
-                <h3 className="font-display text-xl font-bold text-ink">
-                  First time? Read how it works
-                </h3>
-                <p className="text-ink-soft text-[15px] mt-1">
-                  Services, what to expect on the first visit, and how to book.
-                </p>
-              </div>
-              <ArrowRight size={20} className="text-teal-600 group-hover:translate-x-1 transition-transform shrink-0" />
-            </div>
+          <Reveal className="text-center mb-12">
+            <p className="text-xs font-bold tracking-[0.18em] uppercase text-teal-600">Our Branches</p>
+            <h2 className="font-display text-2xl md:text-3xl font-extrabold text-ink mt-2">
+              Visit Our Branches Near You
+            </h2>
+            <p className="text-ink-soft mt-3 max-w-2xl mx-auto leading-relaxed">
+              Jelcos has branches across Kerala to bring trusted home nursing, elderly care, and
+              house help closer to your family. Choose your nearest branch to get started.
+            </p>
           </Reveal>
+          <div className="grid md:grid-cols-3 gap-6">
+            <Reveal delay={60}>
+              <a
+                href="/ayathil"
+                className="block rounded-3xl border border-slate-200 bg-white p-8 hover:border-teal-200 hover:shadow-xl transition-all group"
+              >
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-10 h-10 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                    <MapPin size={22} />
+                  </div>
+                  <div>
+                    <h3 className="font-display font-bold text-ink text-xl">Ayathil — Head Office</h3>
+                    <p className="text-xs font-bold text-teal-600">Head Office · Kollam</p>
+                  </div>
+                </div>
+                <p className="text-ink-soft text-[15px] mb-4 line-clamp-2">
+                  Jelcos Home Nursing, Ayathil, Kollam - 691021, Near Meditrina Hospital
+                </p>
+                <p className="text-ink-faint text-sm mb-5">
+                  Serving Kollam city and surrounding areas, all Kerala and outside Kerala
+                  consultation — responsible for service quality and training
+                </p>
+                <div className="flex items-center gap-2 text-teal-700 font-bold text-sm">
+                  <ArrowRight size={16} /> View Branch
+                </div>
+              </a>
+            </Reveal>
+            <Reveal delay={100}>
+              <a
+                href="/kalluvathukkal"
+                className="block rounded-3xl border border-slate-200 bg-white p-8 hover:border-teal-200 hover:shadow-xl transition-all group"
+              >
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-10 h-10 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                    <MapPin size={22} />
+                  </div>
+                  <h3 className="font-display font-bold text-ink text-xl">Kalluvathukkal Branch</h3>
+                </div>
+                <p className="text-ink-soft text-[15px] mb-4 line-clamp-2">
+                  Nadakkal Road, Kalluvathukkal, Kollam, Kerala
+                </p>
+                <p className="text-ink-faint text-sm mb-5">
+                  Serving Parippally, Chathanoor, Paravoor, Varkala, Kallambalam, Attingal, and Kazhakoottam
+                </p>
+                <div className="flex items-center gap-2 text-teal-700 font-bold text-sm">
+                  <ArrowRight size={16} /> View Branch
+                </div>
+              </a>
+            </Reveal>
+            <Reveal delay={140}>
+              <a
+                href="/karunagappally"
+                className="block rounded-3xl border border-slate-200 bg-white p-8 hover:border-teal-200 hover:shadow-xl transition-all group"
+              >
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-10 h-10 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+                    <MapPin size={22} />
+                  </div>
+                  <h3 className="font-display font-bold text-ink text-xl">Karunagappally Branch</h3>
+                </div>
+                <p className="text-ink-soft text-[15px] mb-4 line-clamp-2">
+                  Near KIMS Valiyath Hospital, Market Road, Karunagappally, Kerala - 690518
+                </p>
+                <p className="text-ink-faint text-sm mb-5">
+                  Serving Kayamkulam, Haripad, Karunagappally, Oachira, Chavara, Sasthamkotta and all areas within 50 km
+                </p>
+                <div className="flex items-center gap-2 text-teal-700 font-bold text-sm">
+                  <ArrowRight size={16} /> View Branch
+                </div>
+              </a>
+            </Reveal>
+          </div>
         </div>
       </section>
     </main>

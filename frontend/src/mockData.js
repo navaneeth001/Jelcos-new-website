@@ -147,7 +147,13 @@ export const contactInfo = {
   ratingBranch: "4.9",
   branch2Areas: "Serving: Parippally, Chathanoor, Paravoor, Varkala, Kallambalam, Attingal, and Kazhakoottam",
   hours: "Monday - Sunday 10:00 - 18:00",
-  email: "info@jelcos.com"
+  email: "info@jelcos.com",
+  // Karunagappally branch (new)
+  addressBranch3: "Jelcos Home Nursing, Near KIMS Valiyath Hospital, Market Road, Karunagappally, Kerala - 690518",
+  branch3Link: "https://maps.app.goo.gl/JvzhbFFvmwSd3vJB7",
+  ratingBranch3: "5.0",
+  branch3Phone: "+91 81368 23182",
+  branch3Areas: "Serving: Kayamkulam, Haripad, Karunagappally, Oachira, Chavara, Sasthamkotta and all areas within 50 km of Karunagappally"
 };
 
 export const timeSlots = [
